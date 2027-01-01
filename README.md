@@ -11,23 +11,24 @@
   <img src="https://img.shields.io/badge/Anime%20Enjoyer-3A3B40?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="Anime Enjoyer">
 </p>
 
-<p align="center"><code>$ building Skyc-Downloader, fancy websites &amp; other zero-cloud tools</code></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=C41E3A&center=true&vCenter=true&width=760&lines=%24+building+Skyc-Downloader%2C+fancy+websites+%26+other+zero-cloud+tools" alt="typing tagline">
+</p>
 
 <p align="center">
   <a href="https://t.me/elskyyyx"><img src="https://img.shields.io/badge/Telegram-@elskyyyx-C41E3A?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <img src="https://komarev.com/ghpvc/?username=elskyx&label=Profile%20views&color=c41e3a&style=flat-square" alt="Profile views">
 </p>
 
 <p align="center"><sub>───── ⋆⋅☆⋅⋆ ─────</sub></p>
 
-## ⚔️ Tentang
+## ⚔️ About
 
-Halo! Saya **elskyx** — frontend developer yang suka bikin tampilan rapi dan tegas, plus tool client-side yang jalan di browser, Android, dan desktop. Dari React sampai TypeScript, dari HTML sampai CSS, saya rakit sendiri.
+Hey! I'm **elskyx** — a frontend developer who likes sharp, clean interfaces and client-side tools that run in the browser, on Android, and on desktop. From React to TypeScript, from HTML to CSS, I build it all myself.
 
-- **Skyc-Downloader** — media downloader suite 16 platform, 100% zero-cloud (Android / Windows / CLI)
-- **About-Skyc-Downloader** — website showcase resmi Skyc Downloader
-- **openvisor** — pola `/advisor` read-only untuk OpenCode
-- **ple-agent-harness** — agent harness untuk kompetisi Kaggle Google PLE
+- **Skyc-Downloader** — 16-platform media downloader suite, 100% zero-cloud (Android / Windows / CLI)
+- **About-Skyc-Downloader** — official showcase site for Skyc Downloader
+- **openvisor** — read-only `/advisor` pattern for OpenCode
+- **ple-agent-harness** — agent harness for the Kaggle Google PLE competition
 
 ## ⚔️ Tech stack
 
@@ -44,31 +45,29 @@ Halo! Saya **elskyx** — frontend developer yang suka bikin tampilan rapi dan t
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="56" alt="Node.js" title="Node.js">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="56" alt="Figma" title="Figma">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="56" alt="Git" title="Git">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="56" alt="Linux" title="Linux">
 </p>
 
-## ⚔️ Proyek
+## ⚔️ Projects
 
-| Repo | Bahasa | Deskripsi |
+| Repo | Language | Description |
 |---|---|---|
-| [Skyc-Downloader](https://github.com/elskyx/Skyc-Downloader) | JavaScript | Media downloader suite zero-cloud untuk Android, Windows, dan CLI |
-| [About-Skyc-Downloader](https://github.com/elskyx/About-Skyc-Downloader) | TypeScript | Website showcase Skyc Downloader |
-| [openvisor](https://github.com/elskyx/openvisor) | Python | Subagent advisor read-only untuk OpenCode |
-| [ple-agent-harness](https://github.com/elskyx/ple-agent-harness) | Python | Agent harness Kaggle Google PLE |
+| [Skyc-Downloader](https://github.com/elskyx/Skyc-Downloader) | JavaScript | Zero-cloud media downloader suite for Android, Windows, and CLI |
+| [About-Skyc-Downloader](https://github.com/elskyx/About-Skyc-Downloader) | TypeScript | Showcase website for Skyc Downloader |
+| [openvisor](https://github.com/elskyx/openvisor) | Python | Read-only advisor subagent for OpenCode |
+| [ple-agent-harness](https://github.com/elskyx/ple-agent-harness) | Python | Agent harness for Kaggle Google PLE |
 | [flobill](https://github.com/elskyx/flobill) | TypeScript | Web app — [flobill.vercel.app](https://flobill.vercel.app) |
 
-## ✧ Statistik GitHub
+## ⚔️ Contributions
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elskyx&bg_color=111214&title_color=C41E3A&text_color=F2F0F3&icon_color=C41E3A&border_color=C41E3A" width="340" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com/?user=elskyx&border_radius=10&background=111214&border=C41E3A&stroke=C41E3A&ring=C41E3A&fire=F2F0F3&currStreakNum=F2F0F3&sideNums=F2F0F3&currStreakLabel=C41E3A&sideLabels=C41E3A&dates=9A9B9F" width="460" alt="GitHub streak">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elskyx/elskyx/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elskyx/elskyx/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/elskyx/elskyx/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
+  </picture>
+</p>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elskyx&bg_color=111214&title_color=C41E3A&text_color=F2F0F3&icon_color=C41E3A&border_color=C41E3A" width="100%" alt="Most commit language">
-
-## ⚔️ Kontribusi
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elskyx&bg_color=111214&color=F2F0F3&line=C41E3A&point=F2F0F3&area=true&hide_border=false" width="100%" alt="Activity graph">
-
-## ⋆｡°✩ Kontak
+## ⋆｡°✩ Contact
 
 [![Telegram](https://img.shields.io/badge/Telegram-@elskyyyx-C41E3A?style=flat-square&logo=telegram&logoColor=white)](https://t.me/elskyyyx)
 [![Instagram](https://img.shields.io/badge/Instagram-@zennndev.id-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zennndev.id)
@@ -79,4 +78,8 @@ Forking, copying, redistributing, or reusing this project requires prior written
 
 ---
 
-<p align="center"><sub>Banner: ilustrasi Hoshimi Miyabi — kredit lengkap di <a href="CREDITS.md">CREDITS.md</a>.</sub></p>
+<p align="center"><sub>Banners: Hoshimi Miyabi (top) &amp; Haimiya Mio (bottom) — full credits in <a href="CREDITS.md">CREDITS.md</a>.</sub></p>
+
+<p align="center">
+  <img src="assets/banner-footer.png" width="100%" alt="Banner anime Haimiya Mio">
+</p>
