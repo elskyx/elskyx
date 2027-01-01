@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Anime%20Enjoyer-3A3B40?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="Anime Enjoyer">
 </p>
 
-<p align="center"><code>$ building Skyc-Downloader, openvisor &amp; other zero-cloud tools</code></p>
+<p align="center"><code>$ building Skyc-Downloader, fancy websites &amp; other zero-cloud tools</code></p>
 
 <p align="center">
   <a href="https://t.me/elskyyyx"><img src="https://img.shields.io/badge/Telegram-@elskyyyx-C41E3A?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
