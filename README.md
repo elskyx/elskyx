@@ -2,7 +2,7 @@
   <img src="assets/banner.png" width="100%" alt="Banner anime Hoshimi Miyabi">
 </p>
 
-<h1 align="center">elskyx  ⋆｡°✩</h1>
+<h1 align="center">elskyx</h1>
 
 <h3 align="center">Frontend Developer</h3>
 
