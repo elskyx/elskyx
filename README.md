@@ -78,8 +78,6 @@ Forking, copying, redistributing, or reusing this project requires prior written
 
 ---
 
-<p align="center"><sub>Banners: Hoshimi Miyabi (top) &amp; Haimiya Mio (bottom) — full credits in <a href="CREDITS.md">CREDITS.md</a>.</sub></p>
-
 <p align="center">
   <img src="assets/banner-footer.png" width="100%" alt="Banner anime Haimiya Mio">
 </p>
