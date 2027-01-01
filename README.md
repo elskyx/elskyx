@@ -4,7 +4,7 @@
 
 <h1 align="center">elskyx  ⋆｡°✩</h1>
 
-<h3 align="center">Frontend Developer · anime lover · indie builder</h3>
+<h3 align="center">Frontend Developer</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Frontend%20Developer-C41E3A?style=for-the-badge&logo=react&logoColor=white" alt="Frontend Developer">
