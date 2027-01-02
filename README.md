@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=C41E3A&center=true&vCenter=true&width=760&lines=%24+building+Skyc-Downloader%2C+fancy+websites+%26+other+zero-cloud+tools" alt="typing tagline">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=C41E3A&center=true&vCenter=true&width=920&lines=%24%20building%20Skyc-Downloader%2C%20fancy%20websites%20%26%20other%20zero-cloud%20tools" alt="typing tagline">
 </p>
 
 <p align="center">
