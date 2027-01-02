@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=C41E3A&center=true&vCenter=true&width=920&lines=%24%20building%20Skyc-Downloader%2C%20fancy%20websites%20%26%20other%20zero-cloud%20tools;%24%20frontend%20developer%20%7C%20anime%20enjoyer;%24%20react%2C%20typescript%2C%20vite%20%26%20tailwind%20-%20all%20client-side;%24%20openvisor%3A%20a%20read-only%20%2Fadvisor%20for%20OpenCode;%24%20no%20cloud%2C%20no%20tracking%20-%20just%20code;%24%20crafting%20sharp%2C%20clean%20interfaces;%24%20building%20About-Skyc-Downloader%20with%20TypeScript;%24%20Skyc-Downloader%20-%2016-platform%20suite%20for%20Android%2C%20Windows%20%26%20CLI" alt="typing tagline">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=C41E3A&center=true&vCenter=true&width=920&lines=%24%20building%20Skyc-Downloader%2C%20fancy%20websites%20%26%20other%20zero-cloud%20tools;%24%20Just%20a%20frontend%20dev;%24%20react%2C%20typescript%2C%20vite%20%26%20tailwind%20-%20all%20client-side;%24%20openvisor%3A%20a%20read-only%20%2Fadvisor%20for%20OpenCode;%24%20no%20cloud%2C%20no%20tracking%20-%20just%20code;%24%20crafting%20sharp%2C%20clean%20interfaces;%24%20building%20About-Skyc-Downloader%20with%20TypeScript;%24%20Skyc-Downloader%20-%2016-platform%20suite%20for%20Android%2C%20Windows%20%26%20CLI" alt="typing tagline">
 </p>
 
 <p align="center">
